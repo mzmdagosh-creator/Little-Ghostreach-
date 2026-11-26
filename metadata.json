@@ -1,0 +1,6 @@
+{
+  "name": "Little Ghostreach",
+  "description": "A playable 3D medieval chibi action-adventure RPG where a cursed ghost hero explores a torchlit castle sanctuary, clears farmland wing trials, unlocks spectral weapons and relics, and ignites crystal seals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
